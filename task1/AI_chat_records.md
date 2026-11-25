@@ -1,0 +1,2 @@
+https://chatgpt.com/s/cx_6b0708ca80f48191aa1b598c1ad2271d
+这是task1中让codex帮我进行数据清洗并发现问题的对话
