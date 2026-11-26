@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Task 2 - Heart Failure Analysis",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/task2/analyze_heart_failure.py",
+            "python": "${workspaceFolder}/task2/.venv/Scripts/python.exe",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
