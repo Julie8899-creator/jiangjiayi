@@ -2,3 +2,5 @@ https://chatgpt.com/s/cx_6b0708ca80f48191aa1b598c1ad2271d
 这是task1中让codex帮我进行数据清洗并发现问题的对话
 https://chatgpt.com/s/cx_6b093abd1ee481919a2184f96acc199f
 这是task2中让codex帮我用LaTeX拟写论文的对话
+https://chatgpt.com/s/cx_6b09822fcad48191ab3930f6f2c47b7b
+这是task3中让codex帮我用markdown拟写新人快速上手指南的对话
